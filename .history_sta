@@ -1,0 +1,12 @@
+read_liberty NangateOpenCellLibrary_typical.lib
+read_verilog mac_4bit_synth.v
+yosys
+exit
+read_liberty NangateOpenCellLibrary_typical.lib
+read_verilog mac_4bit_mapped.v
+link_design mac_4bit
+create_clock -period 10 clk
+report_checks
+create_clock -period 0.5 clk
+report_checks
+report_power
