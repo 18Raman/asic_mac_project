@@ -1,13 +1,10 @@
-# OS files
-.DS_Store
-Thumbs.db
+# Simulation files
+*.vcd
+sim
 
-# Editors
-.vscode/
-.idea/
-*.swp
+# Yosys outputs
+*_synth.v
+*_mapped.v
 
-# Build
-build/
-out/
-*.o
+# Temporary files
+*.log
